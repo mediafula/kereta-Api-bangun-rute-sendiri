@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kereta Api</string>
+    <string name="main_tab">Main</string>
+    <string name="settings_tab">Pengaturan</string>
+    <string name="addons_tab">Addons</string>
+</resources>

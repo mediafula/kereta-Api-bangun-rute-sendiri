@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/mainTab"
+        android:title="@string/main_tab" />
+    <item
+        android:id="@+id/settingsTab"
+        android:title="@string/settings_tab" />
+    <item
+        android:id="@+id/addonsTab"
+        android:title="@string/addons_tab" />
+</menu>
